@@ -38,3 +38,6 @@ PULP indexes bibliographic entries (such as `author`, `title`, `booktitle`/`jour
             ├── ElasticSearch.java
             ├── Preprocessing.java
             └── Search.java
+
+Start Elasticsearch with Docker:docker compose up -d
+Build the project with Maven:mvn clean compile
