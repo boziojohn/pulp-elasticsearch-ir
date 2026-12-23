@@ -18,6 +18,9 @@ PULP indexes bibliographic entries (such as `author`, `title`, `booktitle`/`jour
 - **Build Configuration (`pom.xml`):** Maven project definition, dependencies, and compiler setup.
 - **Datasets & Specs (`DIT-UoP publications.bib`, `test.bib`, `Ekfwnhsh.pdf`):** Department publication dataset, small test file, and course assignment specification (in Greek).
 
+Start Elasticsearch with Docker:docker compose up -d
+Build the project with Maven:mvn clean compile
+
 ## Repository Structure
 
 ```text
@@ -38,6 +41,3 @@ PULP indexes bibliographic entries (such as `author`, `title`, `booktitle`/`jour
             ├── ElasticSearch.java
             ├── Preprocessing.java
             └── Search.java
-
-Start Elasticsearch with Docker:docker compose up -d
-Build the project with Maven:mvn clean compile
